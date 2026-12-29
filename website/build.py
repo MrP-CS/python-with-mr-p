@@ -47,6 +47,7 @@ LESSONS = {c: sorted((v for v in VIDEOS if v["course"] == c and v["kind"] == "le
                      key=lambda v: v["sequence"]) for c in COURSES}
 GUIDES = {v["course"]: v for v in VIDEOS if v["kind"] == "course_guide"}
 INTROS = {(v["course"], v["topic"]): v for v in VIDEOS if v["kind"] == "topic_intro"}
+REVISION = [v for v in VIDEOS if v["kind"] == "revision"]
 TRAILER = next((v for v in VIDEOS if v["kind"] == "channel_trailer"), None)
 
 e = html.escape
@@ -84,10 +85,10 @@ def path_of(v):
     c = v["course"]
     if v["kind"] == "topic_intro":
         return topic_path(c, v["topic"])
-    if v["kind"] != "lesson":
+    if v["kind"] not in ("lesson", "revision"):
         return COURSES[c][0] if c in COURSES else ""
     if v["id"] not in SLUGS:
-        parent = topic_path(c, v["topic"]) if c in KS3 or c in PAPERS else COURSES[c][0]
+        parent = "revision/" if v["kind"] == "revision" else topic_path(c, v["topic"]) if c in KS3 or c in PAPERS else COURSES[c][0]
         path, n = f"{parent}{slug(v['short_title'])}/", 2
         while path in SLUGS.values():
             path, n = f"{parent}{slug(v['short_title'])}-{n}/", n + 1
@@ -114,16 +115,14 @@ def clip(text, n=155):
 
 
 def playlist_for(course, topic=None):
-    """Find a playlist by its published title, so a missing one gives no link instead of a wrong one."""
-    if course in KS3:
-        n = course[-1]
-        want = f"Year {n} Computing: {topic} (KS3)" if topic else f"Year {n} Computing (KS3)"
-        return next((p for p in PLAYLISTS if p["title"] == want), None)
-    if course in PAPERS:
-        want = f"J277: {topic[:3]} " if topic else f"J277: Paper {course[-1]} "
-        return next((p for p in PLAYLISTS if want in p["title"]), None)
-    word = {"exam-technique": "Exam Technique Masterclass", "gcse-python": "Python with Mr P"}[course]
-    return next((p for p in PLAYLISTS if word in p["title"]), None)
+    """Match a playlist by the videos in it, because titles change on YouTube."""
+    want = {v["id"] for v in (topic_lessons(course, topic) if topic else LESSONS[course])}
+
+    def match(p):
+        ids = set(p["video_ids"])
+        return len(want & ids) / len(want | ids)
+    best = max(PLAYLISTS, key=match)
+    return best if match(best) > .5 else None
 
 
 def playlist_link(course, topic=None, text="Open the full playlist on YouTube"):
@@ -303,7 +302,7 @@ def home():
     byid = {v["id"]: v for v in VIDEOS}
     featured = [byid[i] for i in SITE["featured"] if i in byid]
     recent, seen = [], {}
-    for v in sorted((v for v in VIDEOS if v["kind"] == "lesson" and v not in featured),
+    for v in sorted((v for v in VIDEOS if v["kind"] in ("lesson", "revision") and v not in featured),
                     key=lambda v: v["published_at"], reverse=True):
         if seen.get(v["course"], 0) < 2:
             seen[v["course"]] = seen.get(v["course"], 0) + 1
@@ -351,6 +350,11 @@ def unit_list(p, c):
     return f'<ul class="units">{"".join(out)}</ul>'
 
 
+def whole_papers(p, course=None):
+    vids = [v for v in REVISION if course in (None, v["course"])]
+    return f'<section class="wrap sec"><h2>Revise a whole paper in one video</h2>{rows(p, vids)}</section>' if vids else ""
+
+
 def course_and_topics(c, crumbs):
     path, badge, _, name, short = COURSES[c]
     ks3 = c in KS3
@@ -367,7 +371,7 @@ def course_and_topics(c, crumbs):
     if not ks3:
         ex = exam_videos(paper=c[-1])
         extra = "Section A is worth 50 marks. Section B is worth 30 and asks you to write or refine programs, in OCR Exam Reference Language or a high-level language you know." if c[-1] == "2" else "Every question is mandatory."
-        paper = (f'<section class="wrap sec"><h2>What the exam looks like</h2><p>1 hour 30 minutes, 80 marks, half of the GCSE. You can’t use a calculator. {extra} '
+        paper = whole_papers(p, c) + (f'<section class="wrap sec"><h2>What the exam looks like</h2><p>1 hour 30 minutes, 80 marks, half of the GCSE. You can’t use a calculator. {extra} '
                  f'<a href="{OCR_PAGE}">Check the details on OCR’s J277 page</a>.</p>{rows(p, ex)}</section>')
     p.write(p.head(name, lead, playlist_link(c), badge),
             f'<section class="wrap sec"><h2>Choose a {word}</h2>{unit_list(p, c)}</section>{paper}{course_guide(p, c)}<div class="end"></div>')
@@ -438,9 +442,14 @@ def watch_pages():
     for c in COURSES:
         seq = ordered(c)
         path, badge, _, name, short = COURSES[c]
-        for i, v in enumerate(seq):
+        for v in seq + [r for r in REVISION if r["course"] == c]:
             crumbs = [("", "Home")]
-            if c in KS3:
+            whole = v["kind"] == "revision"
+            i = None if whole else seq.index(v)
+            if whole:
+                crumbs += [("revision/", "Revision")]
+                where = f"{short} revision"
+            elif c in KS3:
                 crumbs += [("ks3/", "KS3"), (path, short), (topic_path(c, v["topic"]), v["topic"])]
                 where = f"{short} {v['topic']}"
             elif c in PAPERS:
@@ -474,7 +483,8 @@ def watch_pages():
             if shorts:
                 right += "<h2>In under a minute</h2><ul class=plain>" + "".join(
                     f'<li><a href="https://www.youtube.com/shorts/{s["id"]}">{e(re.sub(r"\s*#\w+", "", s["short_title"]))}</a> <span class="meta">YouTube Short</span></li>' for s in shorts) + "</ul>"
-            if c in PAPERS and (ex := exam_videos(prefix=v["spec_refs"][0])):
+            ex = exam_videos(paper=c[-1]) if whole else exam_videos(prefix=v["spec_refs"][0]) if c in PAPERS else []
+            if ex:
                 right += "<h2>Exam technique</h2><ul class=plain>" + "".join(
                     f'<li><a href="{p.u(path_of(x))}">{e(x["short_title"])}</a></li>' for x in ex) + "</ul>"
             ocr = [r["url"] for r in v["resources"] or [] if r["type"] == "source"]
@@ -482,7 +492,11 @@ def watch_pages():
                 right += "<h2>From OCR</h2><ul class=plain>" + "".join(
                     f'<li><a href="{e(u)}">{ocr_name(u)}</a></li>' for u in dict.fromkeys(ocr)) + "</ul>"
             pub = f'<p class="note">Published {date(v["published_at"])}.</p>'
-            nb = [((path_of(x), x["short_title"]) if x else None) for x in (seq[i - 1] if i else None, seq[i + 1] if i + 1 < len(seq) else None)]
+            if whole:
+                right += "<h2>Topic by topic</h2><ul class=plain>" + "".join(
+                    f'<li><a href="{p.u(topic_path(c, t))}">{e(t)}</a></li>' for t in topics(c)) + "</ul>"
+            around = (None, None) if whole else (seq[i - 1] if i else None, seq[i + 1] if i + 1 < len(seq) else None)
+            nb = [(path_of(x), x["short_title"]) if x else None for x in around]
             p.write(p.head(v["short_title"], badge=badge),
                     f'<div class="wrap watch"><div>{left}{pub}</div><aside aria-label="About this video">{right}</aside></div>' + pager(p, *nb, "video"))
 
@@ -541,7 +555,7 @@ def revision_page():
     lists = "".join(f'<div class="{c}"><h3>{COURSES[c][3]}</h3><ul class="plain" style="padding:0">' + "".join(
         f'<li><a href="{p.u(topic_path(c, t))}">{e(t)}</a></li>' for t in topics(c)) + "</ul></div>" for c in PAPERS)
     last = [ex[n] for n in (11, 7, 5, 12) if n in ex]
-    main = f"""<section class="wrap sec"><h2>How to use the videos</h2><div class="cols">
+    main = whole_papers(p) + f"""<section class="wrap sec"><h2>How to use the videos</h2><div class="cols">
 <div><h3>Find the gap</h3><p>Choose a topic below. Before you press play, write down what you already know about it.</p></div>
 <div><h3>Watch, then close it</h3><p>Watch one video, then explain the idea in your own words without looking. Go back to the part you missed.</p></div>
 <div><h3>Answer a question</h3><p>Try an exam question on the same topic and mark it with the mark scheme. OCR publishes both on <a href="{OCR_PAGE}">its J277 page</a>.</p></div></div></section>
@@ -601,7 +615,7 @@ def videos_page():
     out = ""
     for c in COURSES:
         items = ""
-        for v in ordered(c):
+        for v in ordered(c) + [r for r in REVISION if r["course"] == c]:
             s = " ".join([v["short_title"], v["topic"] or "", COURSES[c][3], *(v["spec_refs"] or []), *(v["key_words"] or []),
                           *v["learning_objectives"], *(ch["title"] for ch in v["chapters"] or [])]).lower()
             where = v["topic"] if c in KS3 or c in PAPERS else f"{COURSES[c][4]} {v['lesson_number']}"

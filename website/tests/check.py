@@ -129,6 +129,11 @@ everything = "\n".join((DIST / n).read_text("utf-8") for n in docs)
 for v in CAT["videos"]:
     if v["format"] == "video" and f'data-id="{v["id"]}"' not in everything:
         bad("catalogue", f"no page shows {v['id']} {v['title']}")
+for n, d in docs.items():
+    depth = n.count("/")
+    if (n.startswith(("ks3/", "gcse/paper")) and depth in (2, 3) or n in ("python/index.html", "exam-technique/index.html")) \
+            and not any("youtube.com/playlist" in x for x in d.links):
+        bad(n, "no playlist link")
 for word in ("view_count", "subscriber", "impressions", "watch hours", "Unity Schools", "@gmail", "analytics-"):
     if word.lower() in everything.lower():
         bad("private", f"found {word!r}")

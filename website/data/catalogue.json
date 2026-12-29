@@ -1,10 +1,36 @@
 {
- "generated_at": "2026-12-29T12:21:10+00:00",
+ "generated_at": "2026-12-29T12:37:32+00:00",
  "playlists": [
   {
+   "id": "PLdSl49ZcW0RM",
+   "title": "Python with Mr P: Complete Programming Course | OCR GCSE Computer Science (J277)",
+   "description": "A complete beginner's course in Python programming for GCSE, in order: a short start here video, then 18 episodes from your first program to a project of your own. Free starter code, challenge sheets, worked solutions and teacher guides for every episode: https://mrp-cs.github.io/python-with-mr-p/ This series supports the programming content of OCR GCSE Computer Science (J277). Mr P Computer Science is an independent channel and is not endorsed by or affiliated with OCR.",
+   "video_ids": [
+    "AfHuSHQ-Y-Y",
+    "Mc--e22VV08",
+    "2UIecn7BFFY",
+    "rQz43N4gob0",
+    "0RDwAz1Ux_o",
+    "cj8JoeFKJIE",
+    "fiOh79rk22E",
+    "23Gc3IccPZc",
+    "_QqNe4xT3co",
+    "wQ9Qq4liKk4",
+    "DJsErn7Ho7U",
+    "XixhwkLOPFQ",
+    "zH2tNxnIGbE",
+    "6Gxhx2ztLnE",
+    "DK8_ro20Hv8",
+    "nleQb9fAQq4",
+    "YSfIfS-95Do",
+    "d0dbJW8b-50",
+    "0Li_FQVQWJo"
+   ]
+  },
+  {
    "id": "PLPL9jZAYzeq0",
-   "title": "OCR J277 Exam Technique Masterclass",
-   "description": "Twelve short videos on exam technique for OCR GCSE Computer Science J277: how marks are won and lost on Paper 1 and Paper 2, with original practice questions throughout. Mr P Computer Science is an independent channel and is not endorsed by or affiliated with OCR.",
+   "title": "Exam Technique Masterclass | OCR GCSE Computer Science (J277)",
+   "description": "Knowing the content is half the job; this series shows how to turn it into marks. Twelve short videos cover command words, the 8-mark question, Section B programs, trace tables, calculations, logic and SQL, using original practice questions. Start with the two \"habits that lose marks\" videos. For Year 10 and Year 11, OCR J277. Independent channel, not endorsed by OCR.",
    "video_ids": [
     "IG-EMmFJWrQ",
     "3OlPXeGUsyo",
@@ -22,8 +48,8 @@
   },
   {
    "id": "PLa9yMFKaCEok",
-   "title": "OCR GCSE Computer Science J277: Paper 2 Computational thinking, algorithms and programming",
-   "description": "Your guide to Paper 2 of OCR GCSE Computer Science (J277): computational thinking, algorithms and programming. Start with the guide, then pick a topic from 2.1 to 2.5. One short video for every point on the specification.",
+   "title": "Paper 2 Complete Course | OCR GCSE Computer Science (J277)",
+   "description": "Everything in Paper 2 of OCR GCSE Computer Science (J277), in specification order: algorithms, programming, robust programs, Boolean logic, and languages and IDEs. Each topic, 2.1 to 2.5, starts with a short intro, then one video for every specification point, with a model exam answer in each. For Year 10 and Year 11. Independent channel, not endorsed by OCR.",
    "video_ids": [
     "ocDqbq5dWvs",
     "73mJX4gD4yM",
@@ -77,8 +103,8 @@
   },
   {
    "id": "PLcehDQ9iJce0",
-   "title": "OCR GCSE Computer Science J277: Paper 1 Computer systems",
-   "description": "Your guide to Paper 1 of OCR GCSE Computer Science (J277): computer systems. Start with the guide, then pick a topic from 1.1 to 1.6. One short video for every point on the specification.",
+   "title": "Paper 1 Complete Course | OCR GCSE Computer Science (J277)",
+   "description": "Everything in Paper 1 of OCR GCSE Computer Science (J277), in specification order. Each topic, 1.1 to 1.6, starts with a short intro, then one video for every specification point, with a model exam answer in each. New to the course? Start at the top. Revising? Jump to the topic you need, then try the Exam Technique Masterclass. For Year 10 and Year 11. Independent channel, not endorsed by OCR.",
    "video_ids": [
     "21TwzfkjvDY",
     "9CxS7-VUwaQ",
@@ -149,7 +175,7 @@
   },
   {
    "id": "PLG_AwF-n9FPA",
-   "title": "OCR GCSE Computer Science J277: 2.5 Programming languages and IDEs",
+   "title": "2.5 Programming languages and IDEs | OCR GCSE Computer Science (J277)",
    "description": "Short concept videos for OCR GCSE Computer Science (J277), topic 2.5 Programming languages and IDEs. Each video explains one idea and shows how it is tested on the exam paper.",
    "video_ids": [
     "EwrIiPnd-uA",
@@ -160,7 +186,7 @@
   },
   {
    "id": "PLPUUWB16Qi0c",
-   "title": "OCR GCSE Computer Science J277: 2.4 Boolean logic",
+   "title": "2.4 Boolean logic | OCR GCSE Computer Science (J277)",
    "description": "Short concept videos for OCR GCSE Computer Science (J277), topic 2.4 Boolean logic. Each video explains one idea and shows how it is tested on the exam paper.",
    "video_ids": [
     "Z6P6SM02LwQ",
@@ -170,7 +196,7 @@
   },
   {
    "id": "PLExv2F3qzTKY",
-   "title": "OCR GCSE Computer Science J277: 2.3 Producing robust programs",
+   "title": "2.3 Producing robust programs | OCR GCSE Computer Science (J277)",
    "description": "Short concept videos for OCR GCSE Computer Science (J277), topic 2.3 Producing robust programs. Each video explains one idea and shows how it is tested on the exam paper.",
    "video_ids": [
     "jR8yoZkOosg",
@@ -185,7 +211,7 @@
   },
   {
    "id": "PLeFhhjLh2yFM",
-   "title": "OCR GCSE Computer Science J277: 2.2 Programming fundamentals",
+   "title": "2.2 Programming fundamentals | OCR GCSE Computer Science (J277)",
    "description": "Short concept videos for OCR GCSE Computer Science (J277), topic 2.2 Programming fundamentals. Each video explains one idea and shows how it is tested on the exam paper.",
    "video_ids": [
     "KQs1OAFvWTw",
@@ -209,7 +235,7 @@
   },
   {
    "id": "PLJV-X6KYbDDI",
-   "title": "OCR GCSE Computer Science J277: 2.1 Algorithms",
+   "title": "2.1 Algorithms | OCR GCSE Computer Science (J277)",
    "description": "Short concept videos for OCR GCSE Computer Science (J277), topic 2.1 Algorithms. Each video explains one idea and shows how it is tested on the exam paper.",
    "video_ids": [
     "73mJX4gD4yM",
@@ -231,7 +257,7 @@
   },
   {
    "id": "PLBIdLscji-Jc",
-   "title": "OCR GCSE Computer Science J277: 1.6 Ethical, legal, cultural and environmental impacts",
+   "title": "1.6 Ethical, legal, cultural and environmental impacts | OCR GCSE Computer Science (J277)",
    "description": "Short concept videos for OCR GCSE Computer Science (J277), topic 1.6 Ethical, legal, cultural and environmental impacts. Each video explains one idea and shows how it is tested on the exam paper.",
    "video_ids": [
     "28JJs-kJWcU",
@@ -248,7 +274,7 @@
   },
   {
    "id": "PLGXt8-FMslGw",
-   "title": "OCR GCSE Computer Science J277: 1.5 Systems software",
+   "title": "1.5 Systems software | OCR GCSE Computer Science (J277)",
    "description": "Short concept videos for OCR GCSE Computer Science (J277), topic 1.5 Systems software. Each video explains one idea and shows how it is tested on the exam paper.",
    "video_ids": [
     "5pciztT13-I",
@@ -261,7 +287,7 @@
   },
   {
    "id": "PLFZzFz5Rog8o",
-   "title": "OCR GCSE Computer Science J277: 1.4 Network security",
+   "title": "1.4 Network security | OCR GCSE Computer Science (J277)",
    "description": "Short concept videos for OCR GCSE Computer Science (J277), topic 1.4 Network security. Each video explains one idea and shows how it is tested on the exam paper.",
    "video_ids": [
     "ImHbqvHsfuM",
@@ -279,7 +305,7 @@
   },
   {
    "id": "PLWyqfpmPucMc",
-   "title": "OCR GCSE Computer Science J277: 1.3 Computer networks, connections and protocols",
+   "title": "1.3 Computer networks, connections and protocols | OCR GCSE Computer Science (J277)",
    "description": "Short concept videos for OCR GCSE Computer Science (J277), topic 1.3 Computer networks, connections and protocols. Each video explains one idea and shows how it is tested on the exam paper.",
    "video_ids": [
     "7QuLYBNFw6w",
@@ -299,7 +325,7 @@
   },
   {
    "id": "PLAXTQev5aw90",
-   "title": "OCR GCSE Computer Science J277: 1.2 Memory and storage",
+   "title": "1.2 Memory and storage | OCR GCSE Computer Science (J277)",
    "description": "Short concept videos for OCR GCSE Computer Science (J277), topic 1.2 Memory and storage: primary storage, RAM and ROM, virtual memory, secondary storage, and storage devices. Mr P Computer Science.",
    "video_ids": [
     "q8gaApfRsuM",
@@ -324,7 +350,7 @@
   },
   {
    "id": "PLX0QOCW3pS5o",
-   "title": "OCR GCSE Computer Science J277: 1.1 Systems architecture",
+   "title": "1.1 Systems architecture | OCR GCSE Computer Science (J277)",
    "description": "Short concept videos for OCR GCSE Computer Science (J277), topic 1.1 Systems architecture, in specification order: the fetch-execute cycle, the parts of the CPU, von Neumann architecture, and CPU performance. Each video explains one concept from the specification and how to answer exam questions on it, and has chapters so you can jump straight to the part you need.",
    "video_ids": [
     "9CxS7-VUwaQ",
@@ -352,7 +378,7 @@
   {
    "id": "PLX4Zrr6ChUrI",
    "title": "Year 9 Computing: Robotics (KS3)",
-   "description": "AI, decisions and strategy with the VEX AIM robot: how AI Vision learned, decisions with if, loops, custom controls, and the Delivery Dash. Each video ends with a homework quiz you can copy for your own class.",
+   "description": "AI, decisions and strategy with a robot: how AI Vision learned, decisions with if, loops, custom controls, and the Delivery Dash. Each video ends with a homework quiz you can copy for your own class.",
    "video_ids": [
     "WjEXTeRIals",
     "fu8qi9VKzf4",
@@ -366,7 +392,7 @@
   {
    "id": "PLbDRax8kwv3E",
    "title": "Year 8 Computing: Robotics (KS3)",
-   "description": "Coding the VEX AIM robot with precision, in six short lessons: angles and diagonals, a slalom, headings, delivering cargo, AI Vision, and scoring from anywhere. Each video ends with a homework quiz you can copy for your own class.",
+   "description": "Coding a robot with precision, in six short lessons: angles and diagonals, a slalom, headings, delivering cargo, AI Vision, and scoring from anywhere. Each video ends with a homework quiz you can copy for your own class.",
    "video_ids": [
     "14cXpVncrHs",
     "OB1PoO6fnH8",
@@ -380,7 +406,7 @@
   {
    "id": "PLNi-Ai4UOj_0",
    "title": "Year 7 Computing: Robotics (KS3)",
-   "description": "Coding and driving the VEX AIM robot, in six short lessons: meet the robot, kick or place, Button Coding, decomposition, block coding with parameters, and moving sideways. Each video ends with a homework quiz you can copy for your own class.",
+   "description": "Coding and driving a robot, in six short lessons: meet the robot, kick or place, Button Coding, decomposition, block coding with parameters, and moving sideways. Each video ends with a homework quiz you can copy for your own class.",
    "video_ids": [
     "8TkyqR1xNfU",
     "B92I7v7WHp4",
@@ -393,8 +419,8 @@
   },
   {
    "id": "PLfrv3TTfqblE",
-   "title": "Year 7 Computing (KS3)",
-   "description": "Every Year 7 Computing lesson, in order: creative media, networks, programming in Scratch, spreadsheets and the micro:bit. Each video ends with a homework quiz you can copy for your own class.",
+   "title": "Year 7 Computing: Complete KS3 Course",
+   "description": "Every Year 7 Computing lesson, in the order of the Teach Computing curriculum: micro:bit, creative media, networks, programming in Scratch, spreadsheets and using media, with an extra robotics unit at the end. Start with the guide, then work down the list. Each video ends with a homework quiz you can copy for your own class. Independent channel, not endorsed by NCCE or the Raspberry Pi Foundation.",
    "video_ids": [
     "b-1WmuucH4I",
     "DcAEYrr-D0Q",
@@ -627,8 +653,8 @@
   },
   {
    "id": "PLWQQ3X__oaVg",
-   "title": "Year 9 Computing (KS3)",
-   "description": "Every Year 9 Computing lesson, in order: Python with sequences of data, 3D animation, going audiovisual, cybersecurity, data science, physical computing and artificial intelligence. Each video ends with a homework quiz you can copy for your own class.",
+   "title": "Year 9 Computing: Complete KS3 Course",
+   "description": "Every Year 9 Computing lesson, in the order of the Teach Computing curriculum: Python with sequences of data, 3D animation, data science, going audiovisual, cybersecurity and physical computing, with extra artificial intelligence and robotics units at the end. Start with the guide, then work down the list. Each video ends with a homework quiz you can copy for your own class. Independent channel, not endorsed by NCCE or the Raspberry Pi Foundation.",
    "video_ids": [
     "hIYfYAtSON4",
     "b1TcVRf8k44",
@@ -683,8 +709,8 @@
   },
   {
    "id": "PLeq7b4DQuj1s",
-   "title": "Year 8 Computing (KS3)",
-   "description": "Every Year 8 Computing lesson, in order: computing systems, vector graphics, developing for the web, representations, mobile app development and an introduction to Python. Each video ends with a homework quiz you can copy for your own class.",
+   "title": "Year 8 Computing: Complete KS3 Course",
+   "description": "Every Year 8 Computing lesson, in the order of the Teach Computing curriculum: vector graphics, computing systems, developing for the web, representations, mobile app development and an introduction to Python, with an extra robotics unit at the end. Start with the guide, then work down the list. Each video ends with a homework quiz you can copy for your own class. Independent channel, not endorsed by NCCE or the Raspberry Pi Foundation.",
    "video_ids": [
     "cn0i7DQ63sQ",
     "CICFoC4LiCw",
@@ -12002,6 +12028,200 @@
    "learning_objectives": []
   },
   {
+   "id": "Af9BgG-siuY",
+   "title": "OCR GCSE Computer Science Paper 1: Complete Revision (J277) | Every Topic, One Video",
+   "short_title": "OCR GCSE Computer Science Paper 1: Complete Revision (J277)",
+   "format": "video",
+   "kind": "revision",
+   "course": "gcse-paper-1",
+   "year_group": null,
+   "papers": [
+    1
+   ],
+   "spec_refs": [],
+   "topic": "Whole-paper revision",
+   "lesson_number": null,
+   "sequence": 66,
+   "summary": "Every topic on OCR GCSE Computer Science Paper 1 (J277/01), in specification order, in one video: systems architecture, memory and storage, networks, network security, systems software and the impacts of digital technology.",
+   "key_words": [],
+   "chapters": [
+    {
+     "start": "0:00",
+     "title": "Paper 1 complete revision: how to use this video"
+    },
+    {
+     "start": "0:18",
+     "title": "1.1 Systems architecture: the CPU and its parts"
+    },
+    {
+     "start": "1:55",
+     "title": "Registers: an address, or data?"
+    },
+    {
+     "start": "2:59",
+     "title": "The fetch-execute cycle"
+    },
+    {
+     "start": "4:04",
+     "title": "The CPU: common mistakes, worked example, questions"
+    },
+    {
+     "start": "6:31",
+     "title": "CPU performance: clock speed, cache, cores"
+    },
+    {
+     "start": "8:57",
+     "title": "Embedded systems"
+    },
+    {
+     "start": "10:31",
+     "title": "1.2 Memory and storage: RAM and ROM"
+    },
+    {
+     "start": "12:01",
+     "title": "Virtual memory"
+    },
+    {
+     "start": "13:03",
+     "title": "Secondary storage"
+    },
+    {
+     "start": "15:33",
+     "title": "Units of data storage"
+    },
+    {
+     "start": "16:55",
+     "title": "Binary and denary"
+    },
+    {
+     "start": "18:42",
+     "title": "Binary addition and overflow"
+    },
+    {
+     "start": "20:20",
+     "title": "Hexadecimal"
+    },
+    {
+     "start": "21:44",
+     "title": "Binary shifts"
+    },
+    {
+     "start": "23:26",
+     "title": "Characters: ASCII and Unicode"
+    },
+    {
+     "start": "24:46",
+     "title": "Images"
+    },
+    {
+     "start": "26:16",
+     "title": "Sound"
+    },
+    {
+     "start": "27:01",
+     "title": "Compression"
+    },
+    {
+     "start": "28:14",
+     "title": "File size calculations"
+    },
+    {
+     "start": "30:14",
+     "title": "1.3 Networks: LANs and WANs"
+    },
+    {
+     "start": "31:35",
+     "title": "Network performance"
+    },
+    {
+     "start": "32:31",
+     "title": "Client-server and peer-to-peer"
+    },
+    {
+     "start": "33:57",
+     "title": "Network hardware"
+    },
+    {
+     "start": "35:21",
+     "title": "The internet, hosting and DNS"
+    },
+    {
+     "start": "36:29",
+     "title": "The cloud"
+    },
+    {
+     "start": "37:36",
+     "title": "Star and mesh topologies"
+    },
+    {
+     "start": "39:06",
+     "title": "Wired and wireless connections"
+    },
+    {
+     "start": "41:03",
+     "title": "Encryption"
+    },
+    {
+     "start": "41:30",
+     "title": "IP and MAC addresses"
+    },
+    {
+     "start": "42:45",
+     "title": "Standards and protocols"
+    },
+    {
+     "start": "44:36",
+     "title": "Layers"
+    },
+    {
+     "start": "45:47",
+     "title": "1.4 Network security: six threats"
+    },
+    {
+     "start": "48:06",
+     "title": "Preventing attacks"
+    },
+    {
+     "start": "51:05",
+     "title": "1.5 Systems software: the operating system"
+    },
+    {
+     "start": "53:29",
+     "title": "Utility software"
+    },
+    {
+     "start": "55:17",
+     "title": "1.6 Impacts of digital technology"
+    },
+    {
+     "start": "56:47",
+     "title": "Legislation: three Acts"
+    },
+    {
+     "start": "58:12",
+     "title": "Software licences"
+    },
+    {
+     "start": "59:29",
+     "title": "The 8-mark question"
+    },
+    {
+     "start": "1:01:16",
+     "title": "Final knowledge check: twelve questions"
+    },
+    {
+     "start": "1:03:58",
+     "title": "What to do next"
+    }
+   ],
+   "playlist_ids": [],
+   "related_short_ids": [],
+   "resources": [],
+   "published_at": "2026-12-29T12:35:30+00:00",
+   "duration_seconds": 3868,
+   "learning_objectives": []
+  },
+  {
    "id": "ocDqbq5dWvs",
    "title": "Your guide to Paper 2: Algorithms and programming | OCR GCSE Computer Science J277",
    "short_title": "Your guide to Paper 2: Algorithms and programming",
@@ -15049,7 +15269,9 @@
    "summary": "A complete beginner's course in Python programming for GCSE. This video shows you what is in the 18 episodes and how to work through each one. You don't need to have written any code before.",
    "key_words": [],
    "chapters": [],
-   "playlist_ids": [],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
    "related_short_ids": [],
    "resources": [
     {
@@ -15154,7 +15376,9 @@
      "title": "Next episode"
     }
    ],
-   "playlist_ids": [],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
    "related_short_ids": [],
    "resources": [
     {
@@ -15253,7 +15477,9 @@
      "title": "Next episode"
     }
    ],
-   "playlist_ids": [],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
    "related_short_ids": [],
    "resources": [
     {
@@ -15357,7 +15583,9 @@
      "title": "Next episode"
     }
    ],
-   "playlist_ids": [],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
    "related_short_ids": [],
    "resources": [
     {
@@ -15462,7 +15690,9 @@
      "title": "Next episode"
     }
    ],
-   "playlist_ids": [],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
    "related_short_ids": [],
    "resources": [
     {
@@ -15554,7 +15784,9 @@
      "title": "Next episode"
     }
    ],
-   "playlist_ids": [],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
    "related_short_ids": [],
    "resources": [
     {
@@ -15642,7 +15874,9 @@
      "title": "Python and exam reference language"
     }
    ],
-   "playlist_ids": [],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
    "related_short_ids": [],
    "resources": [
     {
@@ -15729,7 +15963,9 @@
      "title": "Python and exam reference language"
     }
    ],
-   "playlist_ids": [],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
    "related_short_ids": [],
    "resources": [
     {
@@ -15820,7 +16056,9 @@
      "title": "Python and exam reference language"
     }
    ],
-   "playlist_ids": [],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
    "related_short_ids": [],
    "resources": [
     {
@@ -15919,7 +16157,9 @@
      "title": "Python and exam reference language"
     }
    ],
-   "playlist_ids": [],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
    "related_short_ids": [],
    "resources": [
     {
@@ -16015,7 +16255,9 @@
      "title": "Python and exam reference language"
     }
    ],
-   "playlist_ids": [],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
    "related_short_ids": [],
    "resources": [
     {
@@ -16107,7 +16349,9 @@
      "title": "Python and exam reference language"
     }
    ],
-   "playlist_ids": [],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
    "related_short_ids": [],
    "resources": [
     {
@@ -16195,7 +16439,9 @@
      "title": "Python and exam reference language"
     }
    ],
-   "playlist_ids": [],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
    "related_short_ids": [],
    "resources": [
     {
@@ -16211,6 +16457,583 @@
     "Pass information in with parameters",
     "Explain why subprograms make a program better",
     "Fix a missing argument"
+   ]
+  },
+  {
+   "id": "6Gxhx2ztLnE",
+   "title": "Functions and Return Values: Bring Back the Score | GCSE Python #13",
+   "short_title": "Functions and Return Values: Bring Back the Score",
+   "format": "video",
+   "kind": "lesson",
+   "course": "gcse-python",
+   "year_group": null,
+   "papers": [
+    2
+   ],
+   "spec_refs": [
+    "2.2.3"
+   ],
+   "topic": "Python programming",
+   "lesson_number": 13,
+   "sequence": 14,
+   "summary": "Send a value back. In this episode of Python with Mr P you write functions that return values, meet local and global variables, and bring the score back to the quiz.",
+   "key_words": [],
+   "chapters": [
+    {
+     "start": "0:00",
+     "title": "The finished program"
+    },
+    {
+     "start": "0:20",
+     "title": "What you will learn"
+    },
+    {
+     "start": "0:35",
+     "title": "Step 1: returning a value"
+    },
+    {
+     "start": "1:34",
+     "title": "Predict: a missing return"
+    },
+    {
+     "start": "2:12",
+     "title": "Debugging: a local variable"
+    },
+    {
+     "start": "2:57",
+     "title": "Step 2: the quiz with a score"
+    },
+    {
+     "start": "3:52",
+     "title": "Your turn: pause and code"
+    },
+    {
+     "start": "4:23",
+     "title": "One possible solution"
+    },
+    {
+     "start": "4:39",
+     "title": "Extension challenge"
+    },
+    {
+     "start": "4:55",
+     "title": "Review"
+    },
+    {
+     "start": "5:15",
+     "title": "GCSE-style question"
+    },
+    {
+     "start": "5:44",
+     "title": "Python and exam reference language"
+    }
+   ],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
+   "related_short_ids": [],
+   "resources": [
+    {
+     "type": "episode_files",
+     "label": "Starter code, challenge sheet and teacher guide",
+     "url": "https://mrp-cs.github.io/python-with-mr-p/#ep13"
+    }
+   ],
+   "published_at": "2026-12-29T12:21:03+00:00",
+   "duration_seconds": 376,
+   "learning_objectives": [
+    "Return a value from a function",
+    "Use the returned value in the main program",
+    "Tell a local variable from a global variable",
+    "Fix a missing return"
+   ]
+  },
+  {
+   "id": "DK8_ro20Hv8",
+   "title": "Input Validation and Defensive Design | GCSE Python #14",
+   "short_title": "Input Validation and Defensive Design",
+   "format": "video",
+   "kind": "lesson",
+   "course": "gcse-python",
+   "year_group": null,
+   "papers": [
+    2
+   ],
+   "spec_refs": [
+    "2.3.1"
+   ],
+   "topic": "Python programming",
+   "lesson_number": 14,
+   "sequence": 15,
+   "summary": "What if somebody types \"six\"? In this episode of Python with Mr P you validate input with loops, meet the main types of validation check, and write a password check.",
+   "key_words": [],
+   "chapters": [
+    {
+     "start": "0:00",
+     "title": "The finished program"
+    },
+    {
+     "start": "0:23",
+     "title": "What you will learn"
+    },
+    {
+     "start": "0:38",
+     "title": "The problem: no protection"
+    },
+    {
+     "start": "1:06",
+     "title": "Debugging: and instead of or"
+    },
+    {
+     "start": "1:53",
+     "title": "Predict: a boundary value"
+    },
+    {
+     "start": "2:21",
+     "title": "Step 2: a type check"
+    },
+    {
+     "start": "3:26",
+     "title": "Maintainable code"
+    },
+    {
+     "start": "3:47",
+     "title": "Authentication: a password"
+    },
+    {
+     "start": "4:06",
+     "title": "Your turn: pause and code"
+    },
+    {
+     "start": "4:36",
+     "title": "One possible solution"
+    },
+    {
+     "start": "4:51",
+     "title": "Extension challenge"
+    },
+    {
+     "start": "5:08",
+     "title": "Review"
+    },
+    {
+     "start": "5:32",
+     "title": "GCSE-style question"
+    },
+    {
+     "start": "6:02",
+     "title": "Python and exam reference language"
+    }
+   ],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
+   "related_short_ids": [],
+   "resources": [
+    {
+     "type": "episode_files",
+     "label": "Starter code, challenge sheet and teacher guide",
+     "url": "https://mrp-cs.github.io/python-with-mr-p/#ep14"
+    }
+   ],
+   "published_at": "2026-12-29T12:22:09+00:00",
+   "duration_seconds": 391,
+   "learning_objectives": [
+    "Validate input with a while loop",
+    "Name the common validation checks: range, type, length and presence",
+    "Check a password (authentication)",
+    "Fix a validation loop that never runs"
+   ]
+  },
+  {
+   "id": "nleQb9fAQq4",
+   "title": "Test Plans and Test Data: Find the Bugs | GCSE Python #15",
+   "short_title": "Test Plans and Test Data: Find the Bugs",
+   "format": "video",
+   "kind": "lesson",
+   "course": "gcse-python",
+   "year_group": null,
+   "papers": [
+    2
+   ],
+   "spec_refs": [
+    "2.3.2"
+   ],
+   "topic": "Python programming",
+   "lesson_number": 15,
+   "sequence": 16,
+   "summary": "Prove that your program works. In this episode of Python with Mr P you choose test data, write a test plan, and use failed tests to find two hidden logic errors.",
+   "key_words": [],
+   "chapters": [
+    {
+     "start": "0:00",
+     "title": "A test plan"
+    },
+    {
+     "start": "0:23",
+     "title": "What you will learn"
+    },
+    {
+     "start": "0:39",
+     "title": "The program we are testing"
+    },
+    {
+     "start": "1:07",
+     "title": "Four kinds of test data"
+    },
+    {
+     "start": "1:40",
+     "title": "Writing the test plan"
+    },
+    {
+     "start": "2:11",
+     "title": "Running the tests"
+    },
+    {
+     "start": "3:31",
+     "title": "Debugging: using the failed tests"
+    },
+    {
+     "start": "4:38",
+     "title": "Iterative and final testing"
+    },
+    {
+     "start": "4:54",
+     "title": "Your turn: pause and plan"
+    },
+    {
+     "start": "5:30",
+     "title": "One possible plan"
+    },
+    {
+     "start": "5:48",
+     "title": "Extension challenge"
+    },
+    {
+     "start": "6:05",
+     "title": "Review"
+    },
+    {
+     "start": "6:32",
+     "title": "GCSE-style question"
+    },
+    {
+     "start": "7:02",
+     "title": "Trace tables in the exam"
+    }
+   ],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
+   "related_short_ids": [],
+   "resources": [
+    {
+     "type": "episode_files",
+     "label": "Starter code, challenge sheet and teacher guide",
+     "url": "https://mrp-cs.github.io/python-with-mr-p/#ep15"
+    }
+   ],
+   "published_at": "2026-12-29T12:22:40+00:00",
+   "duration_seconds": 455,
+   "learning_objectives": [
+    "Choose normal, boundary, invalid and erroneous test data",
+    "Write and use a test plan",
+    "Find and fix logic errors from failed tests",
+    "Explain refining"
+   ]
+  },
+  {
+   "id": "YSfIfS-95Do",
+   "title": "File Handling: Save and Load High Scores | GCSE Python #16",
+   "short_title": "File Handling: Save and Load High Scores",
+   "format": "video",
+   "kind": "lesson",
+   "course": "gcse-python",
+   "year_group": null,
+   "papers": [
+    2
+   ],
+   "spec_refs": [
+    "2.2.3"
+   ],
+   "topic": "Python programming",
+   "lesson_number": 16,
+   "sequence": 17,
+   "summary": "Make your program remember. In this episode of Python with Mr P you write to a file, read it back and append to it, then build a high score program.",
+   "key_words": [],
+   "chapters": [
+    {
+     "start": "0:00",
+     "title": "The finished program"
+    },
+    {
+     "start": "0:22",
+     "title": "What you will learn"
+    },
+    {
+     "start": "0:36",
+     "title": "Step 1: writing to a file"
+    },
+    {
+     "start": "1:15",
+     "title": "Step 2: reading a file"
+    },
+    {
+     "start": "1:55",
+     "title": "Debugging: a number that is really text"
+    },
+    {
+     "start": "2:34",
+     "title": "Predict: write mode"
+    },
+    {
+     "start": "3:13",
+     "title": "Step 3: the high score program"
+    },
+    {
+     "start": "3:44",
+     "title": "Your turn: pause and code"
+    },
+    {
+     "start": "4:18",
+     "title": "One possible solution"
+    },
+    {
+     "start": "4:37",
+     "title": "Extension challenge"
+    },
+    {
+     "start": "4:54",
+     "title": "Review"
+    },
+    {
+     "start": "5:16",
+     "title": "GCSE-style question"
+    },
+    {
+     "start": "5:49",
+     "title": "Python and exam reference language"
+    }
+   ],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
+   "related_short_ids": [],
+   "resources": [
+    {
+     "type": "episode_files",
+     "label": "Starter code, challenge sheet and teacher guide",
+     "url": "https://mrp-cs.github.io/python-with-mr-p/#ep16"
+    }
+   ],
+   "published_at": "2026-12-29T12:23:33+00:00",
+   "duration_seconds": 378,
+   "learning_objectives": [
+    "Open a file, write to it and close it",
+    "Read a file back, one line at a time",
+    "Append to a file without wiping it",
+    "Cast data that has been read from a file"
+   ]
+  },
+  {
+   "id": "d0dbJW8b-50",
+   "title": "Independent Project: Design, Write, Test, Refine | GCSE Python #17",
+   "short_title": "Independent Project: Design, Write, Test, Refine",
+   "format": "video",
+   "kind": "lesson",
+   "course": "gcse-python",
+   "year_group": null,
+   "papers": [
+    2
+   ],
+   "spec_refs": [
+    "2.1.2",
+    "2.3.1",
+    "2.3.2"
+   ],
+   "topic": "Python programming",
+   "lesson_number": 17,
+   "sequence": 18,
+   "summary": "Over to you. In this episode of Python with Mr P you watch a snack bar till go from a brief to a tested, refined program, then choose one of three briefs for a project of your own.",
+   "key_words": [],
+   "chapters": [
+    {
+     "start": "0:00",
+     "title": "The finished program"
+    },
+    {
+     "start": "0:20",
+     "title": "What you will learn"
+    },
+    {
+     "start": "0:35",
+     "title": "Step 1: design from the brief"
+    },
+    {
+     "start": "1:16",
+     "title": "Step 2: build the smallest version"
+    },
+    {
+     "start": "1:52",
+     "title": "Predict: zero straight away"
+    },
+    {
+     "start": "2:23",
+     "title": "Debugging: a logic error"
+    },
+    {
+     "start": "3:14",
+     "title": "Step 3: refine"
+    },
+    {
+     "start": "4:10",
+     "title": "Your turn: choose a brief"
+    },
+    {
+     "start": "5:09",
+     "title": "One possible solution: brief 1"
+    },
+    {
+     "start": "5:31",
+     "title": "Extension challenge"
+    },
+    {
+     "start": "5:43",
+     "title": "Review"
+    },
+    {
+     "start": "6:02",
+     "title": "GCSE-style question"
+    },
+    {
+     "start": "6:32",
+     "title": "In your exam"
+    }
+   ],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
+   "related_short_ids": [],
+   "resources": [
+    {
+     "type": "episode_files",
+     "label": "Starter code, challenge sheet and teacher guide",
+     "url": "https://mrp-cs.github.io/python-with-mr-p/#ep17"
+    }
+   ],
+   "published_at": "2026-12-29T12:24:02+00:00",
+   "duration_seconds": 420,
+   "learning_objectives": [
+    "Break a brief into inputs, processes and outputs",
+    "Build a program in small steps, testing as you go",
+    "Refine a working program with validation, a function and comments"
+   ]
+  },
+  {
+   "id": "0Li_FQVQWJo",
+   "title": "Python vs OCR Exam Reference Language, Side by Side | GCSE Python #18",
+   "short_title": "Python vs OCR Exam Reference Language, Side by Side",
+   "format": "video",
+   "kind": "lesson",
+   "course": "gcse-python",
+   "year_group": null,
+   "papers": [
+    2
+   ],
+   "spec_refs": [],
+   "topic": "Python programming",
+   "lesson_number": 18,
+   "sequence": 19,
+   "summary": "Read the language of your exam paper. In this final episode of Python with Mr P, Python and OCR Exam Reference Language go side by side: selection, loops, operators, strings, arrays and subprograms.",
+   "key_words": [],
+   "chapters": [
+    {
+     "start": "0:00",
+     "title": "This is not Python"
+    },
+    {
+     "start": "0:22",
+     "title": "What you will learn"
+    },
+    {
+     "start": "0:44",
+     "title": "Selection: then and endif"
+    },
+    {
+     "start": "1:08",
+     "title": "Counting loops: to and next"
+    },
+    {
+     "start": "1:23",
+     "title": "Predict: how many numbers?"
+    },
+    {
+     "start": "2:00",
+     "title": "While loops, and do until"
+    },
+    {
+     "start": "2:18",
+     "title": "Operators: DIV, MOD and powers"
+    },
+    {
+     "start": "2:40",
+     "title": "Strings: length, upper and substring"
+    },
+    {
+     "start": "2:56",
+     "title": "Debugging a translation"
+    },
+    {
+     "start": "3:35",
+     "title": "Arrays and subprograms"
+    },
+    {
+     "start": "4:11",
+     "title": "Your turn: translate into Python"
+    },
+    {
+     "start": "4:42",
+     "title": "One possible solution"
+    },
+    {
+     "start": "5:05",
+     "title": "Extension challenge"
+    },
+    {
+     "start": "5:18",
+     "title": "Review"
+    },
+    {
+     "start": "5:34",
+     "title": "GCSE-style question"
+    },
+    {
+     "start": "6:08",
+     "title": "In your exam"
+    },
+    {
+     "start": "6:21",
+     "title": "End of the series"
+    }
+   ],
+   "playlist_ids": [
+    "PLdSl49ZcW0RM"
+   ],
+   "related_short_ids": [],
+   "resources": [
+    {
+     "type": "episode_files",
+     "label": "Starter code, challenge sheet and teacher guide",
+     "url": "https://mrp-cs.github.io/python-with-mr-p/#ep18"
+    }
+   ],
+   "published_at": "2026-12-29T12:24:52+00:00",
+   "duration_seconds": 406,
+   "learning_objectives": [
+    "Read a program written in OCR Exam Reference Language",
+    "Spot the differences from Python",
+    "Translate a short program from one into the other",
+    "Avoid the two classic traps: for loops and substrings"
    ]
   },
   {
