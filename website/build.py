@@ -534,7 +534,7 @@ def exam_page():
 
 
 def revision_page():
-    p = Page("revision/", "OCR GCSE Computer Science revision (J277) | Mr P",
+    p = Page("revision/", "OCR GCSE Computer Science J277 revision | Mr P Computer Science",
              "How to revise OCR GCSE Computer Science J277 with free short videos: check a topic, practise questions, then sharpen your exam technique.",
              crumbs=[("", "Home")])
     ex = {v["lesson_number"]: v for v in LESSONS["exam-technique"]}

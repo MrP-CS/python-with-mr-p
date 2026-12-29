@@ -100,7 +100,7 @@ def main(out):
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<title>Mr P website draft</title>
+<title>Mr P Computer Science website draft</title>
 <meta name="claude:search" content="A clickable draft of a computer science video website. It has pages for KS3, GCSE Paper 1 and Paper 2, Python, exam technique, revision and teachers, plus a video search. Dark navy headers with a colour for each course.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="style.css">
