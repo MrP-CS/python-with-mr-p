@@ -1,0 +1,35 @@
+# Builds, checks and publishes the site. A failed check stops the job before
+# anything is deployed, so the live site stays as it was.
+# This file only takes effect once website/ is the root of its own repository.
+name: Publish website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python3 build.py
+      - run: python3 tests/check.py --live
+      - name: Page addresses must already be saved
+        run: git diff --exit-code data/slugs.json
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+          include-hidden-files: true
+      - id: deploy
+        uses: actions/deploy-pages@v4
